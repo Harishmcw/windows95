@@ -41,9 +41,8 @@ jobs:
           arch: armv7l
         - os: windows-11-arm
           arch: arm64
-        # Publishing artifacts for multiple Windows architectures has
-        # a bug which can cause the wrong architecture to be downloaded
-        # for an update, so until that is fixed, only build Windows x64
+        # Windows arm64 is built natively on windows-11-arm (above)
+        # instead of cross-compiling on windows-latest
         exclude:
         - os: windows-latest
           arch: arm64
